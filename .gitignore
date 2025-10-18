@@ -1,0 +1,27 @@
+# Compiler files
+cache/
+out/
+
+# Broadcast logs
+broadcast/
+!broadcast/**/sepolia/         # (optional) keep a specific network if you want
+broadcast/**/31337/            # ignore anvil
+broadcast/**/dry-run/
+
+# Docs
+docs/
+
+# Coverage
+coverage/
+lcov.info
+
+# Editor/OS junk
+.vscode/
+.DS_Store
+*.swp
+*.log
+
+# Dotenv (cover common variants)
+.env
+.env.*
+*.env
